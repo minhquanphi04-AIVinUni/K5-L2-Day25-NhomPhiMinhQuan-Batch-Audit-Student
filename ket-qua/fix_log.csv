@@ -1,0 +1,4 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,all,all,dx/dy,"-0.25,+0.35",Sua lech mat bang L-XY (med_xy_off Cyclist 0.316m),220,"med_pts Cyclist=52.0, med_xy_off=0.316m","med_pts Cyclist=91.0, L-XY cleared","2 box V3"
+lo4,Car,Car,scale-l/w/h,"1.15,1.18,1.18 --keep-base",Sua thu nho kich thuoc Car L-SIZE (0% trong Bang 4.3),135,"med Car 3.54x1.49x1.27m (0% Bang 4.3)","med Car 4.07x1.75x1.50m (61% Bang 4.3)","2 box V3"
+lo6,all,all,dz,"-0.53",Sua bay lo lung L-Z toan lo (base-gz +0.535m),192,"med base Car=-1.23m, Cyclist=-0.89m","med base Car=-1.76m, Cyclist=-1.42m","2 box V3"

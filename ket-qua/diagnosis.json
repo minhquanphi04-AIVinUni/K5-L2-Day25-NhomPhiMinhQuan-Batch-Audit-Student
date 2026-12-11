@@ -1,0 +1,79 @@
+{
+  "group": "NhomPhiMinhQuan",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "all",
+      "fix": {
+        "dx": -0.25,
+        "dy": 0.35
+      },
+      "evidence": "med_xy_off Cyclist 0.316m (dx=-0.175, dy=+0.226); sau sua med_pts Cyclist tang 52->91, con canh bao L-Z Cyclist +0.312m",
+      "verdict": "Hold",
+      "root_cause": "cảm biến",
+      "opened": 7,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "khong co lo trong batch_report; QC 0/12 loi chinh",
+      "verdict": "Release",
+      "opened": 7,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {},
+      "evidence": "7/17 cap Cyclist-Car trong 8m lech yaw > 135 deg (41.2%); can xac nhan camera 2 chieu duong",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 7,
+      "final_file": ""
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.15,
+        "scale_w": 1.18,
+        "scale_h": 1.18,
+        "keep_base": true
+      },
+      "evidence": "med Car 3.54x1.49x1.27m (0% Bang 4.3); sau sua 4.07x1.75x1.50m (61% Bang 4.3), batch_report_sau_sua L-NONE, QC 1/9 E2",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 7,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "batch_report L-NONE; chi Pedestrian (n=10) co E2 rai rac, Car va Cyclist binh thuong",
+      "verdict": "Release",
+      "opened": 6,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {
+        "dz": -0.53
+      },
+      "evidence": "base-gz +0.518m (Car), +0.555m (Cyclist); sau sua dz=-0.53 median_base Car -1.76m, batch_report_sau_sua L-NONE",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 6,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

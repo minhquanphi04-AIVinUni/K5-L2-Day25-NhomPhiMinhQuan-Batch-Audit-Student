@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p23,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,OK,,Dat kich thuoc va do cao mat dat
+lo1,s01f29,p29,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,OK,,Dat kich thuoc va do cao mat dat
+lo1,s01f59,p17,Pedestrian,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo1,s01f59,p25,Cyclist,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo1,s01f59,p35,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,OK,,Dat kich thuoc va do cao mat dat
+lo1,s03f21,p20,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,OK,,Dat kich thuoc va do cao mat dat
+lo1,s04f15,p1,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,OK,,Dat kich thuoc va do cao mat dat
+lo1,s05f39,p18,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo1,s05f39,p22,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,OK,,Dat kich thuoc va do cao mat dat
+lo1,s05f39,p33,Car,69897a1be73f5b6b460eea9130da98111285632e9cf1cb74bfcc60a8a2ac814c,P1,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo2,s01f05,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s01f05,p15,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s01f44,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s01f44,p7,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s01f44,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s01f44,p23,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s01f44,p31,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s02f22,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s04f12,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s05f28,p12,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s05f28,p19,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo2,s05f28,p31,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Dat kich thuoc va do cao mat dat
+lo3,s01f33,p6,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,Dat kich thuoc va do cao mat dat
+lo3,s01f33,p28,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,Dat kich thuoc va do cao mat dat
+lo3,s03f45,p7,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo3,s03f45,p10,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo3,s03f45,p13,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo3,s03f45,p25,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo3,s05f12,p8,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,Dat kich thuoc va do cao mat dat
+lo3,s05f12,p11,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo3,s05f12,p23,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,Dat kich thuoc va do cao mat dat
+lo3,s05f12,p26,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s02f06,p9,Cyclist,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s02f06,p12,Car,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s02f06,p23,Car,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s03f52,p22,Car,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s04f07,p27,Cyclist,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo4,s05f09,p3,Car,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s05f09,p14,Car,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s05f09,p18,Pedestrian,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo4,s05f09,p19,Car,f00077e812c9f15bc675419eadc73b3f344a7bc1a2f418ffa5cbc7f67eb99c11,P2,OK,,Dat kich thuoc va do cao mat dat
+lo5,s01f18,p25,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,Dat kich thuoc va do cao mat dat
+lo5,s01f40,p9,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo5,s01f40,p36,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,Dat kich thuoc va do cao mat dat
+lo5,s02f33,p16,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo5,s02f33,p18,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo5,s02f33,p29,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,Dat kich thuoc va do cao mat dat
+lo5,s04f13,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,Dat kich thuoc va do cao mat dat
+lo5,s04f13,p7,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E6,nhe,Canh bao E6 tren ban cuoi (can xac minh them tren CVAT)
+lo5,s04f58,p9,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,Dat kich thuoc va do cao mat dat
+lo5,s05f19,p6,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo5,s05f19,p25,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo6,s01f43,p14,Car,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo6,s01f43,p27,Cyclist,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,OK,,Dat kich thuoc va do cao mat dat
+lo6,s01f56,p1,Cyclist,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo6,s01f56,p5,Car,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,OK,,Dat kich thuoc va do cao mat dat
+lo6,s02f34,p9,Car,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,OK,,Dat kich thuoc va do cao mat dat
+lo6,s03f57,p18,Car,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,OK,,Dat kich thuoc va do cao mat dat
+lo6,s04f47,p10,Pedestrian,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,E2,chinh,Canh bao E2 tren ban cuoi (can xac minh them tren CVAT)
+lo6,s05f41,p19,Car,631c9ebb7f90d3dd5e0b2e11cc37065df9351cb3c7556822e3227a8a3b137b2e,P3,OK,,Dat kich thuoc va do cao mat dat
